@@ -8,4 +8,4 @@ In addition to my development skills, I have a solid foundation in Agile Methodo
 
 Passionate about excellence in my work, I am dedicated to staying on the cutting edge of technology and contributing to impactful projects, being a key player. With my multifaceted skill set and industry experience, I bring a proactive and innovative approach to problem-solving.
 
-https://www.linkedin.com/in/willian-barbosa-7755a097/
+[LinkedIn](https://www.linkedin.com/in/william-barbosa-7755a097/)
