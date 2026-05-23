@@ -74,6 +74,7 @@ I’m always looking to grow technically, contribute to strong teams, and build 
 ![AWS SNS](https://img.shields.io/badge/AWS-SNS-DD344C?style=for-the-badge&logo=amazonsns&logoColor=white)
 ![AWS RDS](https://img.shields.io/badge/AWS-RDS-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED.svg?style=for-the-badge&logo=Docker&logoColor=white)
+![PM2](https://img.shields.io/badge/pm2-2B037A?style=for-the-badge&logo=pm2&logoColor=fff)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420.svg?style=for-the-badge&logo=Ubuntu&logoColor=white)
