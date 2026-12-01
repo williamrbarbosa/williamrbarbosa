@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=ffffff&center=true&vCenter=true&width=450&lines=William+Barbosa;Full+Stack+Developer)
 
